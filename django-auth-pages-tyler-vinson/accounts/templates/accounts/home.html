@@ -1,0 +1,37 @@
+{% extends "accounts/base_auth.html" %}
+{% load static %}
+
+{% block title %}Home | Member Portal{% endblock %}
+{% block body_class %}home-page{% endblock %}
+{% block page_styles %}
+    <link rel="stylesheet" href="{% static 'accounts/css/home.css' %}">
+{% endblock %}
+
+{% block page_content %}
+<nav class="site-nav" aria-label="Main navigation">
+    <a class="brand" href="{% url 'home' %}">Northstar</a>
+    <div class="nav-actions">
+        <span class="signed-in">Signed in as {{ user.username }}</span>
+        <form method="post" action="{% url 'logged_out' %}">
+            {% csrf_token %}
+            <button class="logout-button" type="submit">Log out</button>
+        </form>
+    </div>
+</nav>
+
+<main class="dashboard">
+    <section class="welcome-panel">
+        <p class="eyebrow">YOUR PRIVATE SPACE</p>
+        <h1>Welcome, {{ user.first_name }}!</h1>
+        <p>You are signed in to your member home page.</p>
+    </section>
+    <section class="profile-card" aria-labelledby="profile-heading">
+        <h2 id="profile-heading">Profile</h2>
+        <dl>
+            <div><dt>Name</dt><dd>{{ user.first_name }} {{ user.last_name }}</dd></div>
+            <div><dt>Username</dt><dd>{{ user.username }}</dd></div>
+            <div><dt>Email</dt><dd>{{ user.email }}</dd></div>
+        </dl>
+    </section>
+</main>
+{% endblock %}

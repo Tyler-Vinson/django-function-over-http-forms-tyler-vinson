@@ -1,0 +1,24 @@
+.logged-out-page {
+    background:
+        radial-gradient(ellipse at 75% 15%, rgba(255, 164, 120, .25), transparent 32%),
+        linear-gradient(135deg, #fff4ec, #fff8f1 52%, #f5edff);
+}
+
+.logged-out-page .auth-card {
+    border-top: 4px solid #ed8f61;
+    text-align: center;
+}
+
+.logged-out-page .eyebrow {
+    color: #ba6845;
+}
+
+.logged-out-page .primary-button {
+    width: 100%;
+    background: linear-gradient(110deg, #df744b, #ee9a5c);
+    box-shadow: 0 10px 24px rgba(223, 116, 75, .2);
+}
+
+.logged-out-page .switch-link a {
+    color: #ba6845;
+}

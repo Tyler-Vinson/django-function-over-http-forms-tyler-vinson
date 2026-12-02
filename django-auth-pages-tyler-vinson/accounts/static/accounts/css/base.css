@@ -1,0 +1,152 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-width: 320px;
+    min-height: 100vh;
+    color: #17233c;
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+a {
+    color: inherit;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+.auth-layout {
+    display: grid;
+    min-height: 100vh;
+    place-items: center;
+    padding: 32px 18px;
+}
+
+.auth-card {
+    width: min(100%, 460px);
+    padding: 42px;
+    border: 1px solid rgba(255, 255, 255, .7);
+    border-radius: 24px;
+    background: rgba(255, 255, 255, .94);
+    box-shadow: 0 24px 70px rgba(30, 45, 80, .16);
+}
+
+.eyebrow {
+    margin: 0 0 10px;
+    color: #63718d;
+    font-size: .75rem;
+    font-weight: 800;
+    letter-spacing: .16em;
+}
+
+.auth-card h1 {
+    margin: 0;
+    font-size: clamp(2rem, 5vw, 2.6rem);
+    letter-spacing: -.05em;
+}
+
+.intro {
+    margin: 12px 0 26px;
+    color: #66728a;
+    line-height: 1.6;
+}
+
+.auth-card form p {
+    margin: 0 0 17px;
+}
+
+.auth-card label {
+    display: block;
+    margin-bottom: 7px;
+    color: #35425c;
+    font-size: .9rem;
+    font-weight: 650;
+}
+
+.form-input {
+    width: 100%;
+    min-height: 47px;
+    padding: 10px 13px;
+    border: 1px solid #d5dbea;
+    border-radius: 10px;
+    background: #fff;
+    color: #17233c;
+}
+
+.form-input:focus {
+    outline: 3px solid rgba(70, 111, 240, .18);
+    border-color: #5278e8;
+}
+
+.helptext,
+.auth-card ul {
+    color: #77829a;
+    font-size: .78rem;
+    line-height: 1.5;
+}
+
+.auth-card ul {
+    padding-left: 20px;
+}
+
+.errorlist,
+.form-errors {
+    margin: 8px 0;
+    color: #a52e45;
+    font-size: .86rem;
+}
+
+.primary-button {
+    display: inline-flex;
+    min-height: 48px;
+    align-items: center;
+    justify-content: center;
+    padding: 0 20px;
+    border: 0;
+    border-radius: 11px;
+    background: #345eea;
+    color: white;
+    font-weight: 750;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.auth-card form .primary-button {
+    width: 100%;
+    margin-top: 5px;
+}
+
+.primary-button:hover {
+    filter: brightness(1.06);
+}
+
+.switch-link {
+    margin: 24px 0 0;
+    color: #6b7891;
+    text-align: center;
+    font-size: .92rem;
+}
+
+.switch-link a {
+    color: #345eea;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.notice {
+    padding: 12px 14px;
+    border-radius: 10px;
+    background: #eaf8ef;
+    color: #1d7141;
+    font-size: .9rem;
+}
+
+@media (max-width: 480px) {
+    .auth-card {
+        padding: 30px 23px;
+    }
+}

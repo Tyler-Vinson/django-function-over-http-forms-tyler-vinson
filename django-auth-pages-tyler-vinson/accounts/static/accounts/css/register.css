@@ -1,0 +1,18 @@
+.register-page {
+    background:
+        radial-gradient(ellipse at 86% 12%, rgba(62, 194, 162, .2), transparent 32%),
+        linear-gradient(140deg, #eafaf5, #f5fbff 54%, #eef0ff);
+}
+
+.register-page .auth-card {
+    border-top: 4px solid #1ca783;
+}
+
+.register-page .primary-button {
+    background: linear-gradient(110deg, #118c70, #20ae8b);
+    box-shadow: 0 10px 24px rgba(20, 153, 117, .2);
+}
+
+.register-page .switch-link a {
+    color: #138c70;
+}

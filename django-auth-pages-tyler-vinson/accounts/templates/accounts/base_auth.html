@@ -1,0 +1,14 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% block title %}Member Portal{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'accounts/css/base.css' %}">
+    {% block page_styles %}{% endblock %}
+</head>
+<body class="{% block body_class %}{% endblock %}">
+    {% block page_content %}{% endblock %}
+</body>
+</html>

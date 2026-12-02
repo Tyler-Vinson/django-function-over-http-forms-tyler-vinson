@@ -1,0 +1,126 @@
+.home-page {
+    background: #f3f6fc;
+}
+
+.site-nav {
+    display: flex;
+    min-height: 76px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 clamp(20px, 6vw, 84px);
+    border-bottom: 1px solid #e3e8f2;
+    background: #fff;
+}
+
+.brand {
+    color: #263d75;
+    font-size: 1.25rem;
+    font-weight: 850;
+    letter-spacing: -.04em;
+    text-decoration: none;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.signed-in {
+    color: #6b7891;
+    font-size: .9rem;
+}
+
+.logout-button {
+    min-height: 40px;
+    padding: 0 15px;
+    border: 1px solid #d9e0ed;
+    border-radius: 9px;
+    background: #fff;
+    color: #34425e;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.logout-button:hover {
+    border-color: #edb9c3;
+    background: #fff4f6;
+    color: #a52e45;
+}
+
+.dashboard {
+    display: grid;
+    width: min(100% - 36px, 1050px);
+    gap: 24px;
+    margin: 58px auto;
+}
+
+.welcome-panel {
+    padding: clamp(30px, 6vw, 58px);
+    border-radius: 24px;
+    background: linear-gradient(120deg, #263d75, #4a66ae);
+    color: white;
+    box-shadow: 0 20px 46px rgba(38, 61, 117, .18);
+}
+
+.welcome-panel .eyebrow {
+    color: #c4d2ff;
+}
+
+.welcome-panel h1 {
+    margin: 0;
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    letter-spacing: -.05em;
+}
+
+.welcome-panel > p:last-child {
+    margin-bottom: 0;
+    color: #e0e7ff;
+    line-height: 1.6;
+}
+
+.profile-card {
+    padding: 28px clamp(22px, 4vw, 38px);
+    border: 1px solid #e3e8f2;
+    border-radius: 18px;
+    background: #fff;
+}
+
+.profile-card h2 {
+    margin: 0 0 18px;
+    font-size: 1.15rem;
+}
+
+.profile-card dl {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 18px;
+    margin: 0;
+}
+
+.profile-card dt {
+    margin-bottom: 5px;
+    color: #7a879e;
+    font-size: .8rem;
+}
+
+.profile-card dd {
+    margin: 0;
+    color: #293752;
+    font-weight: 650;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 560px) {
+    .site-nav {
+        padding: 0 16px;
+    }
+
+    .nav-actions {
+        gap: 10px;
+    }
+
+    .signed-in {
+        display: none;
+    }
+}

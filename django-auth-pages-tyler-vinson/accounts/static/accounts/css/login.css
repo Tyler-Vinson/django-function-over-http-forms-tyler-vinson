@@ -1,0 +1,14 @@
+.login-page {
+    background:
+        radial-gradient(ellipse at 18% 12%, rgba(116, 145, 255, .28), transparent 34%),
+        linear-gradient(135deg, #edf2ff, #f8f6ff 56%, #e8f4ff);
+}
+
+.login-page .auth-card {
+    border-top: 4px solid #5578ed;
+}
+
+.login-page .primary-button {
+    background: linear-gradient(110deg, #345eea, #7258dc);
+    box-shadow: 0 10px 24px rgba(72, 91, 220, .22);
+}
